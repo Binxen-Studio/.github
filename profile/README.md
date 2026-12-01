@@ -18,7 +18,7 @@
 
 ## 联系
 
-- 邮箱：dev-center@gek-v.com
+- 邮箱：rd@gek-v.com
 - 抖音：https://v.douyin.com/dKl4iIPMsRY/
 
 ---
